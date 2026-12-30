@@ -3,8 +3,6 @@
 > **FOSS has feelings. The receipts have links.**
 > Type in any public GitHub repository and get a kind, funny life story for it, written by a **local open-weight model (Gemma via Ollama)** and backed by a vitality score and an evidence ledger you can click and verify.
 
-*Submission for the [Hacktoberfest Open-Source AI Challenge, Week 4: Ghost in the Machine](https://dev.to/challenges/hacktoberfest-week4-2026-10-26)* 👻🌼
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Open AI](https://img.shields.io/badge/AI-Gemma%20%7C%20Ollama%20(local)-orange)
@@ -58,7 +56,6 @@ The week 4 theme asks for something spooky, or something that honors the past in
 | | |
 |---|---|
 | **Live Demo** | [software-cemetery.onrender.com](https://software-cemetery.onrender.com) |
-| **DEV post** | `<ADD YOUR DEV POST URL HERE>` |
 
 The app also ships an **Illustrative sample case** (clearly labelled synthetic, not real GitHub data) so the UI can be explored with no token and no internet.
 
